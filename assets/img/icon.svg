@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="WebQuick Bookings">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <clipPath id="cal"><rect x="48" y="64" width="160" height="148" rx="20"/></clipPath>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <rect x="48" y="64" width="160" height="148" rx="20" fill="#fff"/>
+  <g clip-path="url(#cal)"><rect x="48" y="64" width="160" height="44" fill="#4338ca"/></g>
+  <rect x="87" y="46" width="14" height="36" rx="7" fill="#fff" stroke="#1e1b4b" stroke-width="6"/>
+  <rect x="155" y="46" width="14" height="36" rx="7" fill="#fff" stroke="#1e1b4b" stroke-width="6"/>
+  <g fill="#c7c5f2">
+    <circle cx="74" cy="130" r="5"/><circle cx="74" cy="160" r="5"/><circle cx="74" cy="190" r="5"/>
+    <circle cx="182" cy="130" r="5"/><circle cx="182" cy="160" r="5"/><circle cx="182" cy="190" r="5"/>
+  </g>
+  <path d="M141 113 L101 167 H124 L113 209 L155 148 H131 Z" fill="#FF7A3D" stroke="#E05A1F" stroke-width="3" stroke-linejoin="round"/>
+</svg>
